@@ -1,0 +1,99 @@
+body{
+    background:#ffe6f2;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    padding:40px;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.title{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:40px;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+.hearts::before{
+    content:"❤️ ❤️ ❤️ ❤️ ❤️";
+    position:fixed;
+    left:0;
+    width:100%;
+    animation:float 8s linear infinite;
+    opacity:.3;
+    font-size:25px;
+}
+
+@keyframes float{
+
+    from{
+        top:100%;
+    }
+
+    to{
+        top:-10%;
+    }
+
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+.btn-container{
+    margin-top:20px;
+}
+
+button{
+    border:none;
+    padding:15px 25px;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:18px;
+    margin:10px;
+}
+
+.yesBtn{
+    background:#ff4d94;
+    color:white;
+}
+
+.yesBtn:hover{
+    transform:scale(1.05);
+}
+
+#noBtn{
+    background:#ddd;
+}
+.loadingText{
+    color:#ff4d94;
+    font-weight:bold;
+    animation:blink 1s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0.3;
+    }
+}
